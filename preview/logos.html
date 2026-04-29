@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Logos</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: #0B0B0C; color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; }
+  .cell {
+    padding: 24px 20px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 160px; gap: 10px; position: relative;
+  }
+  .cell--light { background: #FFFFFF; color: #0B0B0C; }
+  .cell--dark  { background: #0B0B0C; color: #fff; }
+  .cell--track {
+    background: linear-gradient(135deg, rgba(11,11,12,0.85) 0%, rgba(11,11,12,0.65) 100%), url(../assets/logo-champschool-banner.jpg);
+    background-size: cover; background-position: center;
+    color: #fff;
+  }
+  img { max-width: 100%; max-height: 90px; object-fit: contain; display: block; }
+  .label {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+    opacity: 0.55;
+  }
+  .cell--light .label { color: #3A3A3D; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="cell cell--light">
+    <img src="../assets/logo-ycrs-lockup.jpg" alt="Yamaha Champions Riding School" style="max-height:120px;" />
+    <div class="label">YCRS Lockup · Primary</div>
+  </div>
+  <div class="cell cell--light">
+    <img src="../assets/logo-champ-mark.png" alt="CHAMP wordmark" style="max-height:90px;" />
+    <div class="label">CHAMP Wordmark</div>
+  </div>
+  <div class="cell cell--dark">
+    <img src="../assets/logo-champschool-banner.jpg" alt="ChampSchool banner" style="max-height:120px; max-width:100%;" />
+    <div class="label">ChampSchool · On Track</div>
+  </div>
+  <div class="cell cell--light">
+    <img src="../assets/logo-champschool-tilted.webp" alt="ChampSchool tilted profile mark" style="max-height:120px;" />
+    <div class="label">ChampSchool · Profile Mark</div>
+  </div>
+</div>
+</body>
+</html>

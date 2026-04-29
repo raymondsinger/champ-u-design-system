@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ChampU / YCRS — UI Kit</title>
+<link rel="icon" href="../../assets/favicon-mark.svg">
+<link rel="stylesheet" href="../../colors_and_type.css">
+<style>
+  html, body { margin: 0; background: #0B0B0C; }
+  body { font-family: var(--font-body); color: #fff; }
+  * { box-sizing: border-box; }
+  .section-light { background: #fff; color: #0B0B0C; }
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+  .section { padding: 96px 0; }
+  .eyebrow-red { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #E10600; margin: 0 0 12px; }
+  .h2-display { font-family: var(--font-display); font-size: clamp(40px, 5vw, 64px); line-height: 1; text-transform: uppercase; letter-spacing: -0.01em; margin: 0 0 18px; }
+  .sash { display:inline-block; width: 56px; height: 4px; background: #E10600; margin-bottom: 14px; }
+  .sub-lede { font-size: 18px; line-height: 1.6; max-width: 640px; margin: 0 0 36px; }
+  .sub-lede.on-dark { color: rgba(255,255,255,0.78); }
+  .sub-lede.on-light { color: #3A3A3D; }
+  .sponsor-row { display: flex; gap: 48px; align-items: center; justify-content: center; flex-wrap: wrap; }
+  .grid-courses { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+  .grid-testimonials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 980px) { .grid-courses { grid-template-columns: repeat(2, 1fr); } .grid-testimonials { grid-template-columns: 1fr; } }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" src="Header.jsx"></script>
+<script type="text/babel" src="Hero.jsx"></script>
+<script type="text/babel" src="CourseCard.jsx"></script>
+<script type="text/babel" src="Testimonial.jsx"></script>
+<script type="text/babel" src="FAQ.jsx"></script>
+<script type="text/babel" src="Footer.jsx"></script>
+
+<script type="text/babel">
+const { useState } = React;
+
+function App() {
+  const [enrolled, setEnrolled] = useState({});
+  const handleEnroll = (id) => setEnrolled((e) => ({ ...e, [id]: true }));
+
+  return (
+    <>
+      <Header />
+      <Hero />
+
+      {/* Sponsor row */}
+      <section style={{ background: "#0B0B0C", padding: "32px 0", borderTop: "1px solid rgba(255,255,255,0.06)", borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
+        <div className="container">
+          <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "rgba(255,255,255,0.5)", textAlign: "center", marginBottom: 18 }}>Trusted By</div>
+          <div className="sponsor-row" style={{ filter: "brightness(0) invert(1)", opacity: 0.75 }}>
+            <img src="../../assets/sponsor-yamaha.svg" alt="Yamaha" style={{ height: 32 }} />
+            <img src="../../assets/sponsor-dainese.svg" alt="Dainese" style={{ height: 28 }} />
+            <img src="../../assets/sponsor-arai.svg" alt="Arai" style={{ height: 30 }} />
+            <img src="../../assets/sponsor-bridgestone.svg" alt="Bridgestone" style={{ height: 26 }} />
+            <img src="../../assets/sponsor-yamalube.svg" alt="Yamalube" style={{ height: 28 }} />
+            <img src="../../assets/sponsor-n2.png" alt="N2" style={{ height: 36 }} />
+            <img src="../../assets/sponsor-gbracing.png" alt="GB Racing" style={{ height: 30 }} />
+            <img src="../../assets/sponsor-stompgrip.png" alt="StompGrip" style={{ height: 22 }} />
+            <img src="../../assets/sponsor-chickenhawk.png" alt="Chicken Hawk Racing" style={{ height: 44 }} />
+            <img src="../../assets/sponsor-chatterbox.png" alt="ChatterBox" style={{ height: 30 }} />
+          </div>
+        </div>
+      </section>
+
+      {/* Courses grid */}
+      <section id="price" className="section" style={{ background: "#0B0B0C" }}>
+        <div className="container">
+          <span className="sash"></span>
+          <p className="eyebrow-red">Champ U · Online Curriculum</p>
+          <h2 className="h2-display">Start your journey today.</h2>
+          <p className="sub-lede on-dark">Tune in and level up at your own pace. Develop your motorcycle skills with real-world drills. Unlimited 24/7 access.</p>
+          <div className="grid-courses">
+            <CourseCard eyebrow="Bestseller" title="Core Curriculum" desc="Any Bike, Any Rider, Any Road. The foundation of our 2-Day ChampSchool curriculum." price="$79.95" photo="../../assets/photo-track-cornering.jpg" cta={enrolled.core ? "Enrolled ✓" : "Enroll Now"} />
+            <CourseCard eyebrow="Track Day" title="Track Day" desc="Confidence and enjoyment for every track rider — first-timer or veteran." price="$79.95" photo="../../assets/photo-champu-cover.webp" />
+            <CourseCard eyebrow="New Rider" title="New Rider" desc="Beyond the parking lot. Knowledge and skills for the real world on real roads." price="$29.95" photo="../../assets/photo-instructor-coaching.jpg" />
+            <CourseCard eyebrow="Street Smarts" title="Traffic Survival" desc="Skills and strategies for any rider, on any bike, to enjoy every street ride." price="$79.95" photo="../../assets/photo-rider-portrait.webp" />
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="section section-light">
+        <div className="container">
+          <span className="sash"></span>
+          <p className="eyebrow-red">300+ Five-Star Reviews</p>
+          <h2 className="h2-display">Why students rave about Champ U.</h2>
+          <div className="grid-testimonials" style={{ marginTop: 36 }}>
+            <div style={{ background: "#0B0B0C", color: "#fff", borderRadius: 12, padding: 4 }}>
+              <Testimonial
+                quote="No matter if you are a nugget who just bought your first 390 Duke or an old grey-beard salty-dog with 100,000 miles on your current Road King — Champ U is well worth it."
+                name="Dave" source="CanyonChasers" />
+            </div>
+            <div style={{ background: "#0B0B0C", color: "#fff", borderRadius: 12, padding: 4 }}>
+              <Testimonial
+                quote="It takes days to complete. But I could take it at my pace — and man, is there good stuff in there. The lessons need to be going out to everyone who rides."
+                name="Josh" source="YammieNoob" />
+            </div>
+            <div style={{ background: "#0B0B0C", color: "#fff", borderRadius: 12, padding: 4 }}>
+              <Testimonial
+                quote="I used the techniques I learned last night. A car came to a complete stop in front of me — my fingers were on the brake, and I came to a controlled stop mid-corner."
+                name="JB" source="Student" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="section section-light" style={{ background: "#FAFAFA", paddingTop: 0 }}>
+        <div className="container" style={{ maxWidth: 880 }}>
+          <span className="sash"></span>
+          <p className="eyebrow-red">Frequently Asked</p>
+          <h2 className="h2-display">FAQs.</h2>
+          <div style={{ marginTop: 28 }}>
+            <FAQ items={[
+              { q: "What is Champ U?", a: "Champ U is an online training course that teaches the theory curriculum of ChampSchool, but leaves the practice up to the user. It's designed to help riders become more confident and safer, and improve their technique." },
+              { q: "What does the Core Curriculum cover?", a: "40 videos, 30 drills, and 40 quizzes covering reasons why we crash, braking, body position, downshifting, traction, vision, and more." },
+              { q: "Is the course a license waiver?", a: "No. We don't replace state licensing courses — but students taking Champ U find their license courses much easier." },
+              { q: "Why buy Champ U instead of watching YouTube?", a: "Because YouTube is a coin toss: for every reputable source there are five that aren't. Champ U uses professional racers and instructors to teach Best Practices — it aims to be the last source you ever need." },
+              { q: "How long do I have access?", a: "For as long as it's still on the internet. You purchased a perpetual-access license. We're not about to take it away." },
+            ]} />
+          </div>
+        </div>
+      </section>
+
+      {/* Big CTA */}
+      <section style={{
+        background: "linear-gradient(180deg, #0B0B0C 0%, #2a0a09 100%)",
+        padding: "120px 0", textAlign: "center", color: "#fff",
+      }}>
+        <div className="container">
+          <span className="sash"></span>
+          <h2 className="h2-display" style={{ fontSize: "clamp(48px, 7vw, 96px)" }}>Ready to ride better?</h2>
+          <p className="sub-lede on-dark" style={{ margin: "0 auto 36px" }}>Check dates, locations, and pricing. Reserve your spot in the next ChampSchool.</p>
+          <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap" }}>
+            <a className="btn-ycrs btn-ycrs--primary" href="#">Book a School</a>
+            <a className="btn-ycrs btn-ycrs--outline-on-dark" href="#price">Explore Champ U</a>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>

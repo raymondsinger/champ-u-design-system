@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Badges</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; font-family: var(--font-body); background:#fff; padding: 22px; color:#0B0B0C; }
+  .row { display:flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+  .badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .badge--red { background: #E10600; color: #fff; }
+  .badge--yellow { background: #FFCD00; color: #0B0B0C; }
+  .badge--outline { background: transparent; border: 1.5px solid #0B0B0C; color: #0B0B0C; }
+  .badge--ghost { background: rgba(225,6,0,0.12); color: #E10600; }
+  .badge--dark { background: #0B0B0C; color: #fff; }
+  .dot { width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+  .label { font-family: var(--font-mono); font-size: 10px; color: #87878B; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <span class="badge badge--red"><span class="dot"></span> Live</span>
+    <span class="badge badge--yellow">New</span>
+    <span class="badge badge--ghost">Bestseller</span>
+    <span class="badge badge--outline">Bundle</span>
+    <span class="badge badge--dark">Pro</span>
+  </div>
+  <div class="label">badges/pills · 999px radius · 11px Inter Bold +0.08em uppercase</div>
+</body>
+</html>

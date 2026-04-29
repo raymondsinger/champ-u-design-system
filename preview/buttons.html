@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Buttons</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; font-family: var(--font-body); background:#0B0B0C; padding: 24px; }
+  .row { display:flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .lbl { font-family: var(--font-mono); font-size: 10px; color: rgba(255,255,255,0.5); width: 80px; }
+  .light-row { background: #fff; padding: 14px; border-radius: 6px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <span class="lbl">Primary</span>
+    <button class="btn-ycrs btn-ycrs--primary">Get Started</button>
+    <button class="btn-ycrs btn-ycrs--primary">Enroll Now →</button>
+    <button class="btn-ycrs btn-ycrs--primary" style="padding:10px 18px;font-size:12px">Book a School</button>
+  </div>
+  <div class="row">
+    <span class="lbl">Outline</span>
+    <button class="btn-ycrs btn-ycrs--outline-on-dark">Watch Preview</button>
+    <button class="btn-ycrs btn-ycrs--outline-on-dark">Learn More</button>
+  </div>
+  <div class="row light-row">
+    <button class="btn-ycrs btn-ycrs--primary">Sign Up</button>
+    <button class="btn-ycrs btn-ycrs--outline-on-light">Cancel</button>
+    <a class="btn-ycrs btn-ycrs--ghost" style="color:#0B0B0C">Read More →</a>
+  </div>
+</body>
+</html>

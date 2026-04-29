@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forms</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; font-family: var(--font-body); background:#fff; padding: 22px; color:#0B0B0C; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  label { display:block; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; color: #3A3A3D; }
+  .input, .select, .textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid #D5D5D7; border-radius: 6px; font-family: var(--font-body); font-size: 14px; background: #fff; color: #0B0B0C; }
+  .input:focus { outline: none; border-color: #E10600; box-shadow: 0 0 0 3px rgba(225,6,0,0.18); }
+  .check { display:flex; gap: 10px; align-items: center; font-size: 14px; }
+  .check input { accent-color: #E10600; width: 18px; height: 18px; }
+  .small { font-family: var(--font-mono); font-size: 11px; color: #87878B; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div>
+    <label>Name</label>
+    <input class="input" value="Nick Ienatsch" />
+    <div class="small">default · 14/14 · 6px radius</div>
+  </div>
+  <div>
+    <label>Bike</label>
+    <select class="select"><option>Yamaha YZF-R7</option><option>Yamaha MT-09</option></select>
+    <div class="small">select with same style</div>
+  </div>
+  <div>
+    <label>Email — focus state</label>
+    <input class="input" value="rider@example.com" autofocus style="border-color:#E10600;box-shadow:0 0 0 3px rgba(225,6,0,0.18)" />
+    <div class="small">focus = red ring</div>
+  </div>
+  <div>
+    <label class="check"><input type="checkbox" checked> I agree to ride safer.</label>
+    <label class="check" style="margin-top:8px"><input type="radio" name="g" checked> Track day</label>
+    <label class="check" style="margin-top:6px"><input type="radio" name="g"> Street</label>
+  </div>
+</div>
+</body>
+</html>

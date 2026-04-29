@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Color — Semantic on Light</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; font-family: var(--font-body); background:#fff; color:#0B0B0C; }
+  .wrap { padding: 20px; display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .row { display:flex; align-items:center; gap: 12px; padding: 10px 12px; border: 1px solid #E5E5E7; border-radius: 8px; }
+  .swatch { width: 36px; height: 36px; border-radius: 6px; flex-shrink: 0; border: 1px solid #E5E5E7; }
+  .label { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+  .value { font-family: var(--font-mono); font-size: 11px; color: #5C5C60; }
+  .stack { display: flex; flex-direction: column; gap: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="row"><div class="swatch" style="background:#FFFFFF"></div><div class="stack"><div class="label">Page bg</div><div class="value">--bg-page-light</div></div></div>
+  <div class="row"><div class="swatch" style="background:#FAFAFA"></div><div class="stack"><div class="label">Surface muted</div><div class="value">--bg-surface-muted</div></div></div>
+  <div class="row"><div class="swatch" style="background:#0B0B0C"></div><div class="stack"><div class="label">FG primary</div><div class="value">--fg-on-light-primary</div></div></div>
+  <div class="row"><div class="swatch" style="background:#3A3A3D"></div><div class="stack"><div class="label">FG secondary</div><div class="value">asphalt-700</div></div></div>
+  <div class="row"><div class="swatch" style="background:#87878B"></div><div class="stack"><div class="label">FG muted</div><div class="value">asphalt-500</div></div></div>
+  <div class="row"><div class="swatch" style="background:#E10600"></div><div class="stack"><div class="label">Action / Link</div><div class="value">--fg-link</div></div></div>
+  <div class="row"><div class="swatch" style="background:#E5E5E7"></div><div class="stack"><div class="label">Border</div><div class="value">--border-on-light</div></div></div>
+  <div class="row"><div class="swatch" style="background:#1FA84A"></div><div class="stack"><div class="label">Success</div><div class="value">--color-success</div></div></div>
+</div>
+</body>
+</html>

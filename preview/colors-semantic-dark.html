@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Color — Semantic on Dark</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; font-family: var(--font-body); background:#0B0B0C; color:#fff; }
+  .wrap { padding: 20px; display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .row { display:flex; align-items:center; gap: 12px; padding: 10px 12px; border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; }
+  .swatch { width: 36px; height: 36px; border-radius: 6px; flex-shrink: 0; }
+  .label { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+  .value { font-family: var(--font-mono); font-size: 11px; color: rgba(255,255,255,0.7); }
+  .stack { display: flex; flex-direction: column; gap: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="row"><div class="swatch" style="background:#0B0B0C; border:1px solid rgba(255,255,255,.2)"></div><div class="stack"><div class="label">Page bg</div><div class="value">--bg-page-dark</div></div></div>
+  <div class="row"><div class="swatch" style="background:#1A1A1B"></div><div class="stack"><div class="label">Surface</div><div class="value">--bg-surface-dark</div></div></div>
+  <div class="row"><div class="swatch" style="background:#FFFFFF"></div><div class="stack"><div class="label">FG primary</div><div class="value">--fg-on-dark-primary</div></div></div>
+  <div class="row"><div class="swatch" style="background:rgba(255,255,255,0.72)"></div><div class="stack"><div class="label">FG secondary</div><div class="value">rgba(255,255,255,.72)</div></div></div>
+  <div class="row"><div class="swatch" style="background:rgba(255,255,255,0.48)"></div><div class="stack"><div class="label">FG muted</div><div class="value">rgba(255,255,255,.48)</div></div></div>
+  <div class="row"><div class="swatch" style="background:#E10600"></div><div class="stack"><div class="label">Action / Link</div><div class="value">--color-champion-red</div></div></div>
+  <div class="row"><div class="swatch" style="background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,.2)"></div><div class="stack"><div class="label">Border</div><div class="value">rgba(255,255,255,.12)</div></div></div>
+  <div class="row"><div class="swatch" style="background:#FFCD00"></div><div class="stack"><div class="label">Caution / Live</div><div class="value">--color-pit-yellow</div></div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Course Card</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; font-family: var(--font-body); background:#0B0B0C; padding: 20px; color:#fff; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .card { border-radius: 10px; overflow: hidden; background: #1A1A1B; box-shadow: 0 6px 16px rgba(0,0,0,0.4); }
+  .img { aspect-ratio: 4 / 5; background:
+    linear-gradient(180deg, rgba(0,0,0,0.0) 0%, rgba(0,0,0,0.85) 100%),
+    radial-gradient(ellipse at 50% 30%, #4a1a1a 0%, #0B0B0C 70%); position: relative; }
+  .img::after { content:''; position: absolute; inset: 0; background:
+    radial-gradient(circle at 30% 70%, rgba(225,6,0,0.25), transparent 60%); }
+  .body { padding: 18px; display:flex; flex-direction:column; gap: 8px; }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #E10600; }
+  .title { font-family: var(--font-display); font-size: 36px; line-height: 1; text-transform: uppercase; margin: 0; }
+  .desc { font-size: 13px; color: rgba(255,255,255,0.72); line-height: 1.5; margin: 0; }
+  .row { display:flex; align-items:center; justify-content: space-between; margin-top: 6px;}
+  .price { font-family: var(--font-display); font-size: 28px; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="card">
+    <div class="img"></div>
+    <div class="body">
+      <div class="eyebrow">Online Course</div>
+      <h3 class="title">Core Curriculum</h3>
+      <p class="desc">Any Bike, Any Rider, Any Road. The foundation of our 2-Day ChampSchool.</p>
+      <div class="row"><span class="price">$79.95</span><a class="btn-ycrs btn-ycrs--primary" style="padding:10px 18px;font-size:12px">Enroll Now</a></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="img" style="background:
+      linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.85) 100%),
+      radial-gradient(ellipse at 50% 30%, #1a2a4a 0%, #0B0B0C 70%);"></div>
+    <div class="body">
+      <div class="eyebrow">In-Person</div>
+      <h3 class="title">ChampSchool</h3>
+      <p class="desc">2 days. Track-side coaching. 4:1 ratio. The flagship program.</p>
+      <div class="row"><span class="price">$1,495+</span><a class="btn-ycrs btn-ycrs--outline-on-dark" style="padding:10px 18px;font-size:12px">Book →</a></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" role="img" aria-label="Yamaha Champions Riding School">
+  <defs>
+    
+  </defs>
+  
+  <rect x="40" y="34" width="60" height="6" fill="#E10600"></rect>
+  <text x="40" y="60" class="ycrs-eyebrow" fill="#FFFFFF">YAMAHA</text>
+  <text x="40" y="120" class="ycrs-display" font-size="64" fill="#FFFFFF">CHAMPIONS</text>
+  <text x="40" y="170" class="ycrs-display" font-size="40" fill="#E10600">RIDING SCHOOL</text>
+</svg>
